@@ -1,0 +1,15 @@
+{
+  "name": "proactive-action-engine-layered-cooldowns",
+  "description": "Defensive publication: idle-time multi-source agent scanner with role gates and per-action-type layered cooldowns.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "proactive-task-generation",
+    "cooldowns",
+    "agent-scheduling",
+    "autonomous-agents"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

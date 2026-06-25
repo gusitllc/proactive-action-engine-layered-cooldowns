@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Proactive-Action Engine with Layered Cooldowns — A Technical Defensive Publication"
+abstract: >-
+  A technical defensive publication describing a Proactive-Action Engine for
+  autonomous AI agents. On a configurable idle-scan interval, a single pass
+  interrogates a plurality of heterogeneous signal sources (deadline, stale-item,
+  pattern/remediation, peer-coordination), each emitting typed candidate actions.
+  Every candidate passes two gates evaluated before any language-model call: a
+  role-based availability gate and a layered cooldown gate keyed per action-TYPE
+  (class-level) rather than per item, with durations read from a configuration
+  bridge. Only candidates passing both gates are enqueued, letting agents become
+  proactive without spamming their own queues or wasting inference budget.
+  Published as public prior art to keep the technique freely practiceable.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-25"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - ai-agents
+  - proactive-task-generation
+  - cooldowns
+  - agent-scheduling
+  - autonomous-agents
